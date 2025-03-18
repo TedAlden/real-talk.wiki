@@ -1,8 +1,6 @@
-# RealTalk API
+# API Endpoints
 
-## API Endpoints
-
-### Authentication
+## Authentication
 
 | HTTP Method | Endpoint                | Description                                  |
 | ----------- | ----------------------- | -------------------------------------------- |
@@ -12,7 +10,7 @@
 | **POST**    | `/auth/forgot-password` | Request password reset email.                |
 | **POST**    | `/auth/reset-password`  | Reset user password.                         |
 
-### Users
+## Users
 
 | HTTP Method | Endpoint                  | Description                    |
 | ----------- | ------------------------- | ------------------------------ |
@@ -23,3 +21,11 @@
 | **GET**     | `/api/users/:userid`      | Get user by user ID.           |
 | **PATCH**   | `/api/users/:userid`      | Update a user with a given ID. |
 | **DELETE**  | `/api/users/:userid`      | Delete a user with a given ID. |
+
+## Followers
+
+...
+
+## Posting
+
+...
