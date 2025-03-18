@@ -1,6 +1,6 @@
 # RealTalk Wiki
 
-Welcome to the real-talk wiki!
+Welcome to the RealTalk wiki!
 
 ## Table of Contents
 
