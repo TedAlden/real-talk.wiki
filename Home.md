@@ -1,5 +1,5 @@
 Welcome to the RealTalk wiki!
 
-## Table of Contents
+# Table of Contents
 
 1. [[RealTalk-API|API Documentation]]
