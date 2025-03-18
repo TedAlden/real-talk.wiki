@@ -1,5 +1,3 @@
-# RealTalk Wiki
-
 Welcome to the RealTalk wiki!
 
 ## Table of Contents
